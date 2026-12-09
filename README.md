@@ -10,9 +10,9 @@
 
 <div align="center">
  
-  🔭 I just finish an internship at IBM :) 
+  🔭 I just finishing sem1 for college :) 
  
-  🌱 I’m currently learning Python, C and Web development. 
+  🌱 I’m currently building on a Website for Splace Architecture. 
 
 </div>
 
