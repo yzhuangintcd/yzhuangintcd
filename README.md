@@ -1,77 +1,48 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=yzhuangintcd.yzhuangintcd" />
+# Paddy Zhuang
 
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Yuchen+Zhuang!;" />
-</h1>
+**Master's Computer Science Student @ Trinity College Dublin** · Dublin, Ireland 🇮🇪  
+Building AI-powered products and full-stack web experiences. 
 
-<h3 align="center">I am a Master Year CS student in Trinity College Dublin, Ireland 🇮🇪 </h3>
+[![Portfolio](https://img.shields.io/badge/Portfolio-yzhuangintcd.github.io-111827?style=flat-square&logo=safari&logoColor=white)](https://yzhuangintcd.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Paddy%20Zhuang-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuchen-zhuang-246085217)
+[![Email](https://img.shields.io/badge/Email-yzhuang%40tcd.ie-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yzhuang@tcd.ie)
 
-<br>
+---
 
-<div align="center">
- 
-  🔭 I just finishing sem1 for college :) 
- 
-  🌱 I’m currently building on a Website for Splace Architecture. 
+**`paddy@tcd ~ ❯` cat ~/currently_building.md**
+> ### 🏗️ [SPLACES Architecture Studio](https://github.com/yzhuangintcd/splaces-architecture)
+> Portfolio and client enquiry website for an architecture studio, built with **Next.js 16 (App Router)**, **React 19**, **Tailwind CSS**, **Motion**, and **Lenis** — featuring an interactive architectural drawing-sheet Services view, custom SVG logo animations, smooth scroll reveals, and WhatsApp/email enquiry workflows.
 
-</div>
+---
 
-<div align="center"> 
-  <a href="mailto:yzhuang@tcd.ie">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
+### 🚀 Selected Projects
+
+| Project | Highlights | Stack |
+| :--- | :--- | :--- |
+| **[Intelliviews](https://github.com/yzhuangintcd/Intelliview)** | **Revolutionizing the Hiring Process Through AI-Powered Interviews.** Replaces traditional interviews with intelligent AI agents and immersive virtual working environments for fair, efficient, and insightful talent evaluation. | `TypeScript` |
+| **[SPLACES Architecture](https://github.com/yzhuangintcd/splaces-architecture)** | Studio portfolio & interactive services showcase with custom cursor, scroll reveals, and client enquiry flow. | `Next.js` · `React` · `Tailwind` |
+| **[CS7IS1 Knowledge Graph](https://github.com/yzhuangintcd/CS7IS1_Project-K)** | Group K's Knowledge Graph system built for CS7IS1 at Trinity College Dublin. | `Python` |
+| **[Chinese Library App](https://github.com/yzhuangintcd/Chinese-Library-App)** | Bilingual (EN/ZH) mobile library app with user registration, book borrowing, and accessibility support. | `React` |
+
+---
+
+**`paddy@tcd ~ ❯` tree ~/stack/**
+> ├── **Languages/** `TypeScript` • `JavaScript` • `Python` • `Java` • `C` • `C#` • `R`  
+> ├── **Frontend/** `Next.js` • `React` • `Tailwind CSS` • `HTML5` • `CSS3`  
+> ├── **Backend & DB/** `Node.js` • `MongoDB`  
+> └── **Tools/** `Git` • `GitHub` • `VS Code`  
+
+---
+
+<details>
+<summary>📊 GitHub Activity & Streak</summary>
+<br />
+<p align="center">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/yzhuangintcd/yzhuangintcd/output/github-contribution-grid-snake.svg" />
+</p>
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=yzhuangintcd&theme=transparent&hide_border=true" />
   </a>
-  <a href="https://www.linkedin.com/in/yuchen-zhuang-246085217" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-
-</div>
-
-<hr/>
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=react,html,css,vscode,github,tailwind,git,r" />
-    <br>
-    <img src="https://skillicons.dev/icons?i=nodejs,python,javascript,mongodb,c,java" /><br>
-</div>
-
-<br/>
-<hr/>
-
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/yzhuangintcd/yzhuangintcd/output/github-contribution-grid-snake.svg" />
-  
-  <br/><br/><br/>
-</div>
-
-<hr/>
-
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align=center>
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=yzhuangintcd&theme=dark" alt="GitHub Streak" /></a>
-  <!-- <img width=390 src="https://streak-stats.demolab.com/?user=yzhuangintcd&theme=dark" alt="streak stats"/> -->
-  <!-- <img width=390 src="[https://github-readme-stats.vercel.app/api?username=yzhuangintcd](https://streak-stats.demolab.com/?user=yzhuangintcd)&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" /> -->
-  <br/>
-  <!-- <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yzhuangintcd&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats&count_private=true" alt="top langs" /> -->
-</div>
-
-<br/><br/>
-
-<hr/>
-
-<br/>
-
-<br/>
-
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+for+Stopping+by+👋;+Have+a+Wonderful+day;" />
-</h1>
-
-Repo Inspiration: 
-<br>
-https://github.com/salesp07/salesp07/blob/main/README.md
-<br>
-https://www.youtube.com/watch?v=eHaXw8Bd_ms
+</p>
+</details>
