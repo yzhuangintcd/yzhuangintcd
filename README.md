@@ -34,7 +34,7 @@ Building AI-powered products and full-stack web experiences.
 
 ---
 
-<details>
+<details open>
 <summary>📊 GitHub Activity & Streak</summary>
 <br />
 <p align="center">
