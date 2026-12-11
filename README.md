@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Kanit&weight=600&size=20&pause=1000&color=C39356&center=true&vCenter=true&width=460&height=34&lines=MSc+CS+%40+Trinity+College+Dublin+%F0%9F%87%AE%F0%9F%87%AA;Building+SPLACES+%26+Intelliviews;Open+to+SWE+%26+AI+opportunities" />
+    <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Kanit&weight=600&size=20&pause=1000&color=C39356&center=true&vCenter=true&width=460&height=34&lines=MSc+CS+%40+Trinity+College+Dublin+%F0%9F%87%AE%F0%9F%87%AA;Building+SPLACES+%26+Website;Open+to+SWE+%26+AI+opportunities" />
   </a><br />
   <a href="https://yzhuangintcd.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-yzhuangintcd.github.io-5E3E17?style=flat-square&logo=safari&logoColor=5E3E17&labelColor=FAEBD7" /></a>
   <a href="https://www.linkedin.com/in/yuchen-zhuang-246085217"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Paddy%20Zhuang-986931?style=flat-square&logo=linkedin&logoColor=FAEBD7&labelColor=5E3E17" /></a>
