@@ -18,6 +18,8 @@
 </a>
 
 **`paddy@tcd ~ ❯` cat ~/currently_building.md**
+> ### [Number Tag](https://number-tag.onrender.com/r/XATGB)
+> 3D multiplayer tag game for the browser, built with **TypeScript**, **Three.js**, **Node.js** and **WebSockets**. Everyone has a 4-digit number over their head: write someone's down in the right order and they're out. Up to 10 players, three maps, bots, and a server that decides every move.
 > ### [SPLACES Architecture Studio](https://github.com/yzhuangintcd/splaces-architecture)
 > Portfolio and client enquiry website for an architecture studio, built with **Next.js 16 (App Router)**, **React 19**, **Tailwind CSS**, **Motion**, and **Lenis** — featuring an interactive architectural drawing-sheet Services view, custom SVG logo animations, smooth scroll reveals, and WhatsApp/email enquiry workflows.
 
@@ -29,8 +31,10 @@
 
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
-| **[Intelliviews](https://github.com/yzhuangintcd/Intelliview)** | **HackEurope Project: Revolutionizing the Hiring Process Through AI-Powered Interviews.** Replaces traditional interviews with intelligent AI agents and immersive virtual working environments for fair, efficient, and insightful talent evaluation. | `TypeScript` . `ElevanLabs` . `Agents` . `3Js` . `Vercel` |
+| **[Number Tag](https://number-tag.onrender.com/r/XATGB)** | 3D multiplayer browser game for up to 10 players, with bots that see and move under the same rules as people. In progress. | `TypeScript` · `Three.js` · `WebSockets` · `Node.js` |
 | **[SPLACES Architecture](https://github.com/yzhuangintcd/splaces-architecture)** | Studio portfolio & interactive services showcase with custom cursor, scroll reveals, and client enquiry flow. | `Next.js` · `React` · `Tailwind` |
+| **[Intelliviews](https://github.com/yzhuangintcd/Intelliview)** | **HackEurope Project: Revolutionizing the Hiring Process Through AI-Powered Interviews.** Replaces traditional interviews with intelligent AI agents and immersive virtual working environments for fair, efficient, and insightful talent evaluation. | `TypeScript` . `ElevanLabs` . `Agents` . `3Js` . `Vercel` |
+
 ---
 
 **`paddy@tcd ~ ❯` tree ~/stack/**
