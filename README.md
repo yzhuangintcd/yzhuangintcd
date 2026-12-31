@@ -18,14 +18,14 @@
 </a>
 
 **`paddy@tcd ~ ❯` cat ~/currently_building.md**
-> ### 🏗️ [SPLACES Architecture Studio](https://github.com/yzhuangintcd/splaces-architecture)
+> ### [SPLACES Architecture Studio](https://github.com/yzhuangintcd/splaces-architecture)
 > Portfolio and client enquiry website for an architecture studio, built with **Next.js 16 (App Router)**, **React 19**, **Tailwind CSS**, **Motion**, and **Lenis** — featuring an interactive architectural drawing-sheet Services view, custom SVG logo animations, smooth scroll reveals, and WhatsApp/email enquiry workflows.
 
 <br clear="right" />
 
 ---
 
-### 🚀 Selected Projects
+### Projects
 
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
